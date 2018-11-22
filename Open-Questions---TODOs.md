@@ -3,3 +3,4 @@
 
 ## Rake:
 - Handle arbitrary args from the user, e.g. `rake ubuntu_dev:run -w /some/dir`
+- Image names should probably use `/` in place of `-`, e.g. `rucker/ubuntu/dev` instead of `rucker/ubuntu-dev`
